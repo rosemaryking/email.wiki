@@ -1,0 +1,1 @@
+Just documenting email code clips & fixes.
