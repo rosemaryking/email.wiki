@@ -20,5 +20,5 @@ u + .body .gmail-blend-difference { background:#FFF; mix-blend-mode:difference; 
 </div>
 ```
 
-See [GIST](https://gist.github.com/rosemaryking/52023c3244301d13ea606c2ffc0b16b1) for example.
-See [Litmus](https://litmus.com/builder/AAnxqCN2tCXtPpN7) for renders
+See [GIST](https://gist.github.com/rosemaryking/52023c3244301d13ea606c2ffc0b16b1) for example.  
+See [Litmus](https://litmus.com/builder/AAnxqCN2tCXtPpN7) for renders.
